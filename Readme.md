@@ -4,7 +4,7 @@
 ## Usage
 1. Clone the repository at any dir available.
 ```bash
-git clone 
+git clone https://github.com/KiRorY/ROS_bag_Data_Process.git
 cd ROS_bag_Data_Process
 ```
 
