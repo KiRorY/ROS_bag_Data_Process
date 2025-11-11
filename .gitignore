@@ -1,0 +1,6 @@
+__pycache__
+bag_data/*
+output_data/csv/*
+output_data/images/*
+.DS_Store
+
